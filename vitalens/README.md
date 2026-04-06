@@ -104,4 +104,4 @@ The healthcare industry is currently undergoing a digital transformation where d
 Published under the MIT License. Developed for the Final Year Project — Healthcare Innovation.
 
 ---
-*Created with ❤️ by the VitaLens Team.*
+*Created with ❤️ by Santhosh Kumar S.*
